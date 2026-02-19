@@ -55,10 +55,7 @@ The bot will:
 
 ---
 
-## Screenshots
-**Notepad automation:**  
-![Notepad Automation](screenshots/screenshot_example.png)
+## Author 
 
-**Execution log:**  
-![Execution Log](screenshots/log_example.png)
+Bipronath Saha
 
